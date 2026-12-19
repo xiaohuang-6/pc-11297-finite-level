@@ -1,0 +1,4 @@
+cap 349/500 ratio 2892539/49900
+negative on [-1,349/500], terminal intervals and depth (10, 5)
+at most 57 positive-weight neighbors
+reduced indicator and square-root interpolation checks 81

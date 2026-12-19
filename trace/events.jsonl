@@ -1,0 +1,2 @@
+{"utc": "2026-12-19T17:18:12.259514+00:00", "argv": ["python3", "--version"], "output": "Python 3.6.15\n", "returncode": 0}
+{"utc": "2026-12-19T17:18:12.270996+00:00", "argv": ["sh", "verify.sh"], "output": "cap 349/500 ratio 2892539/49900\nnegative on [-1,349/500], terminal intervals and depth (10, 5)\nat most 57 positive-weight neighbors\nreduced indicator and square-root interpolation checks 81\n", "returncode": 0}
